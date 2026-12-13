@@ -124,8 +124,6 @@ if input_image is not None:
     st.divider()
     st.subheader("All Probabilities")
     import pandas as pd
-import utils.transport
-import utils.session
     df = pd.DataFrame({
         "Digit": [str(i) for i in range(10)],
         "Probability (%)": [round(p * 100, 2) for p in probs]
